@@ -1,0 +1,53 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    min-height: 72px;
+    padding: 0 24px;
+}
+
+.links {
+    display: flex;
+    gap: 32px;
+}
+
+.links a {
+    transition: color 0.2s ease;
+}
+
+.links a:hover {
+    color: var(--primary-hover);
+}
+
+.active {
+    color: var(--primary);
+    font-weight: bold;
+    text-decoration: underline;
+    text-underline-offset: 8px;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.logo span {
+    color: var(--primary);
+}
+
+@media (max-width: 420px) {
+    .navbar {
+        padding: 0 12px;
+    }
+
+    .logo {
+        font-size: 16px;
+    }
+
+    .links {
+        gap: 14px;
+        font-size: 14px;
+    }
+}

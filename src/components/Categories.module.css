@@ -1,0 +1,51 @@
+.categories {
+    padding-bottom: 72px;
+}
+
+.categories h2 {
+    font-size: 26px;
+    letter-spacing: -0.035em;
+    margin-bottom: 20px;
+}
+
+.columns {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 36px;
+}
+
+.columns article {
+    border-top: 1px solid var(--border);
+    padding-top: 18px;
+}
+
+.columns h3 {
+    font-size: 19px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    margin-bottom: 10px;
+}
+
+.columns span {
+    color: var(--primary);
+    margin-left: 6px;
+}
+
+.columns li a {
+    display: inline-block;
+    padding-block: 4px;
+    color: var(--text-muted);
+}
+
+.columns a:hover {
+    color: var(--primary-hover);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+@media (max-width: 620px) {
+    .columns {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}

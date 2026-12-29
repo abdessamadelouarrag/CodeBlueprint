@@ -1,0 +1,44 @@
+.breadcrumbs ol {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    row-gap: 6px;
+    list-style: none;
+    margin-bottom: 32px;
+    font-size: 14px;
+    color: var(--text-muted);
+}
+
+.breadcrumbs li {
+    display: flex;
+    align-items: center;
+}
+
+.breadcrumbs li + li::before {
+    content: "";
+    height: 6px;
+    width: 6px;
+    border: solid currentColor;
+    border-width: 1px 1px 0 0;
+    transform: rotate(45deg);
+    margin: 0 14px;
+}
+
+.breadcrumbs a:hover {
+    color: var(--primary-hover);
+}
+
+.breadcrumbs span {
+    color: var(--text);
+}
+
+@media (max-width: 420px) {
+    .breadcrumbs ol {
+        font-size: 13px;
+        margin-bottom: 24px;
+    }
+
+    .breadcrumbs li + li::before {
+        margin: 0 9px;
+    }
+}

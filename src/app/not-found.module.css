@@ -1,0 +1,64 @@
+.page {
+    min-height: calc(100svh - 69px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 48px 20px;
+    text-align: center;
+}
+
+.code {
+    color: var(--primary);
+    font: 700 clamp(72px, 14vw, 128px) / 1.2 var(--font-geist-mono), monospace;
+    letter-spacing: -0.06em;
+    padding-right: 0.06em;
+}
+
+.page h1 {
+    margin: 24px 0 12px;
+    font-size: clamp(28px, 5vw, 44px);
+    line-height: 1.15;
+    letter-spacing: -0.04em;
+}
+
+.message {
+    max-width: 42ch;
+    color: var(--text-muted);
+    text-wrap: balance;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 32px;
+}
+
+.actions a {
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-weight: 600;
+    background: var(--primary);
+    color: var(--background);
+}
+
+.actions a:hover {
+    background: var(--primary-hover);
+}
+
+.actions a + a {
+    background: transparent;
+    color: var(--text);
+    border: 1px solid var(--border);
+}
+
+.actions a + a:hover {
+    background: var(--surface);
+}
+
+.actions a:focus-visible {
+    outline: 2px solid var(--primary-hover);
+    outline-offset: 4px;
+}

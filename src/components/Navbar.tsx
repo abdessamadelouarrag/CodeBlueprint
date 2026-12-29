@@ -6,7 +6,7 @@ import styles from "./Navbar.module.css";
 export default function Navbar() {
     const pathname = usePathname()
     return (
-        <nav className={styles.navbar}>
+        <nav className={styles.navbar} aria-label="Navigation principale">
             <Link href="/" className={styles.logo}>
                 Code<span>Blueprint</span>
             </Link>
